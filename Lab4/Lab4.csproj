@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Lab2/Shared/Protocol.cs" Link="Shared/Protocol.cs" />
+    <Compile Include="../Lab2/Shared/Crypto.cs" Link="Shared/Crypto.cs" />
+  </ItemGroup>
+</Project>

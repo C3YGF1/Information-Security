@@ -8,3 +8,4 @@ test.txt
 test-ouput.txt
 test-output.txt
 output.txt
+*.pcapng
