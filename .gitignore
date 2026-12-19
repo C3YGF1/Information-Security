@@ -1,0 +1,10 @@
+bin/
+obj/
+.idea/
+.vs/
+*.user
+*.suo
+test.txt
+test-ouput.txt
+test-output.txt
+output.txt
