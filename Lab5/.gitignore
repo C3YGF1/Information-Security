@@ -1,0 +1,5 @@
+accounts.json
+accounts.json.tmp
+server-identity.key
+server-pin.txt
+*.pcapng
